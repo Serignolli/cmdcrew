@@ -14,7 +14,7 @@
 
   const EN = {
     "meta.title": "CmdCrew — a tiny pixel crew for your Claude Code",
-    "meta.description": "A pixel art crew that works alongside Claude Code and lets you know when it's done. On top of the terminal or in a little room in the corner of the screen, one per terminal. Free and open source.",
+    "meta.description": "A pixel art crew that works alongside Claude Code and lets you know when it's done, on top of the terminal or in a corner of the screen. Free and open source.",
     "meta.ogTitle": "CmdCrew for Claude Code",
     "meta.ogDescription": "A pixel art crew that works alongside Claude Code and lets you know when it's done.",
 
